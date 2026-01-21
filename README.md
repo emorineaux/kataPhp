@@ -3,6 +3,7 @@
 ## Mission
 
 Corriger le code pour que tous les tests passent.
+L’objectif est d’évaluer ta capacité à intervenir sur un projet existant, dans une logique proche d’un environnement professionnel réel.
 
 ### Règles métier
 
